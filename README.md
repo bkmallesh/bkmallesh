@@ -1,5 +1,5 @@
 <h2 align="left">
-  Hi there! 
+  Hi there!
   <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30" />
   <br><br>
   I'm Bannela Kuruva Mallesh, Full Stack Developer 💻
@@ -13,8 +13,8 @@
 
 - 🎓 Full Stack Developer (Fresher)
 - 🧑‍🎓 BE Student (2022–2026), JNTUA Anantapur
-- 🌱 Trained in **Python Full Stack Development**
-- 🔭 Interested in **Web Development & Backend Systems**
+- 🌱 Trained in <b>Python Full Stack Development</b>
+- 🔭 Interested in <b>Web Development & Backend Systems</b>
 - ⚡ Quick learner | Problem solver | Team player
 
 ---
@@ -42,35 +42,51 @@
 
 <h2 align="left">📌 Major Project</h2>
 
-**Machine Learning Based IoT Intrusion Detection System**
+<b>Machine Learning Based IoT Intrusion Detection System</b>
 
-- Built an intrusion detection system using **Random Forest, XGBoost, KNN, AdaBoost**
-- Classified attacks like **DoS, Exploits & Reconnaissance**
-- Developed web interface using **Flask, HTML, CSS, JavaScript**
+- Built an intrusion detection system using <b>Random Forest, XGBoost, KNN, AdaBoost</b>
+- Classified attacks like <b>DoS, Exploits & Reconnaissance</b>
+- Developed web interface using <b>Flask, HTML, CSS, JavaScript</b>
 - Optimized for local deployment on mid-range hardware
 
 ---
 
 <h2 align="left">🎓 Training & Internship</h2>
 
-**Python Full Stack Developer Trainee**  
+<b>Python Full Stack Developer Trainee</b>  
 📍 Pentagon Space (Jan 2026 – Jun 2026)
 
 - Developed responsive web apps using HTML, CSS, JS, Bootstrap  
-- Built backend apps using **Django & Flask (MVC architecture)**  
-- Created and integrated **RESTful APIs**  
-- Implemented CRUD operations with **MySQL & SQLite**
+- Built backend apps using <b>Django & Flask (MVC architecture)</b>  
+- Created and integrated <b>RESTful APIs</b>  
+- Implemented CRUD operations with <b>MySQL & SQLite</b>
 
 ---
 
-<h2 align="left">📊 GitHub Stats</h2>
+<h2 align="left">⭐ GitHub Highlights</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=bkmallesh&theme=tokyonight&no-frame=true&row=1&column=6"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=bkmallesh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bkmallesh&theme=tokyonight"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bkmallesh&layout=compact&theme=tokyonight"/>
+</p>
+
+---
+
+<h2 align="left">📌 Pinned Repositories</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bkmallesh&repo=Machine-Learning-IoT-IDS&theme=tokyonight"/>
 </p>
 
 ---
@@ -78,10 +94,16 @@
 <h2 align="left">🤝 Connect With Me</h2>
 
 <p align="left">
-  <a href="https://linkedin.com/in/yourprofile" target="_blank">
+  <a href="https://www.linkedin.com/in/b-k-mallesh-3223452aa/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin"/>
   </a>
   <a href="mailto:bkmallesh40@gmail.com">
     <img src="https://img.shields.io/badge/Email-red?style=flat&logo=gmail"/>
   </a>
+</p>
+
+---
+
+<p align="center">
+  ⭐ <b>If you like my work, please give a star to my repositories!</b> ⭐
 </p>
